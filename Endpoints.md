@@ -6,29 +6,17 @@
 {
     "rooms": [
         {
-            "roomID": "room1",
-            "gasSensor": {
-                "sensorId": "001"
-            },
-            "humiditySensor": {
-                "sensorId": "001"
-            },
-            "lightSensor": {
-                "sensorId": "001"
-            },
-            "temperatureSensor": {
-                "sensorId": "001"
-            },
-            "ventilationSensor": {
-                "sensorId": "001"
-            },
-            "waterLeakSensor": {
-                "sensorId": "001"
-            },
+            "gasSensor": {},
+            "humiditySensor": {},
+            "lightSensor": {},
+            "temperatureSensor": {},
+            "ventilationSensor": {},
+            "waterLeakSensor": {},
             "windows": [
                 {
+                    "material": "wood",
                     "windowSensor": {
-                        "sensorId": "002"
+                        "isWindowOpen": false
                     }
                 }
             ],
@@ -36,8 +24,7 @@
                 {
                     "material": "wood",
                     "doorSensor": {
-                        "isDoorOpen": false,
-                        "sensorId": "001"
+                        "isDoorOpen": false
                     }
                 }
             ]
@@ -45,37 +32,25 @@
     ],
     "kitchens": [
         {
-            "gasSensor": {
-                "sensorId": "001"
-            },
-            "humiditySensor": {
-                "sensorId": "001"
-            },
-            "lightSensor": {
-                "sensorId": "001"
-            },
-            "temperatureSensor": {
-                "sensorId": "001"
-            },
-            "ventilationSensor": {
-                "sensorId": "001"
-            },
-            "waterLeakSensor": {
-                "sensorId": "001"
-            },
+            "gasSensor": {},
+            "humiditySensor": {},
+            "lightSensor": {},
+            "temperatureSensor": {},
+            "ventilationSensor": {},
+            "waterLeakSensor": {},
             "windows": [
                 {
+                    "material": "wood",
                     "windowSensor": {
-                        "sensorId": "002"
+                        "isWindowOpen": false
                     }
                 }
             ],
             "doors": [
                 {
-                    "material": "wood",                    
+                    "material": "wood",
                     "doorSensor": {
-                        "isDoorOpen": false,
-                        "sensorId": "001"
+                        "isDoorOpen": false
                     }
                 }
             ]
@@ -83,28 +58,17 @@
     ],
     "bathrooms": [
         {
-            "gasSensor": {
-                "sensorId": "001"
-            },
-            "humiditySensor": {
-                "sensorId": "001"
-            },
-            "lightSensor": {
-                "sensorId": "001"
-            },
-            "temperatureSensor": {
-                "sensorId": "001"
-            },
-            "ventilationSensor": {
-                "sensorId": "001"
-            },
-            "waterLeakSensor": {
-                "sensorId": "001"
-            },
+            "gasSensor": {},
+            "humiditySensor": {},
+            "lightSensor": {},
+            "temperatureSensor": {},
+            "ventilationSensor": {},
+            "waterLeakSensor": {},
             "windows": [
                 {
+                    "material": "wood",
                     "windowSensor": {
-                        "sensorId": "002"
+                        "isWindowOpen": false
                     }
                 }
             ],
@@ -112,8 +76,7 @@
                 {
                     "material": "wood",
                     "doorSensor": {
-                        "isDoorOpen": false,
-                        "sensorId": "001"
+                        "isDoorOpen": false
                     }
                 }
             ]
@@ -121,28 +84,17 @@
     ],
     "garages": [
         {
-            "gasSensor": {
-                "sensorId": "001"
-            },
-            "humiditySensor": {
-                "sensorId": "001"
-            },
-            "lightSensor": {
-                "sensorId": "001"
-            },
-            "temperatureSensor": {
-                "sensorId": "001"
-            },
-            "ventilationSensor": {
-                "sensorId": "001"
-            },
-            "waterLeakSensor": {
-                "sensorId": "001"
-            },
+            "gasSensor": {},
+            "humiditySensor": {},
+            "lightSensor": {},
+            "temperatureSensor": {},
+            "ventilationSensor": {},
+            "waterLeakSensor": {},
             "windows": [
                 {
+                    "material": "wood",
                     "windowSensor": {
-                        "sensorId": "002"
+                        "isWindowOpen": false
                     }
                 }
             ],
@@ -150,8 +102,7 @@
                 {
                     "material": "wood",
                     "doorSensor": {
-                        "isDoorOpen": false,
-                        "sensorId": "001"
+                        "isDoorOpen": false
                     }
                 }
             ]
@@ -159,37 +110,22 @@
     ],
     "livingRooms": [
         {
-            "gasSensor": {
-                "sensorId": "001"
-            },
-            "humiditySensor": {
-                "sensorId": "001"
-            },
-            "lightSensor": {
-                "sensorId": "001"
-            },
-            "temperatureSensor": {
-                "sensorId": "001"
-            },
-            "ventilationSensor": {
-                "sensorId": "001"
-            },
-            "waterLeakSensor": {
-                "sensorId": "001"
-            },
+            "gasSensor": {},
+            "humiditySensor": {},
+            "lightSensor": {},
+            "temperatureSensor": {},
+            "ventilationSensor": {},
+            "waterLeakSensor": {},
             "windows": [
                 {
-                    "windowSensor": {
-                        "sensorId": "002"
-                    }
+                    "windowSensor": {}
                 }
             ],
             "doors": [
                 {
                     "material": "wood",
                     "doorSensor": {
-                        "isDoorOpen": false,
-                        "sensorId": "001"
+                        "isDoorOpen": false
                     }
                 }
             ]
@@ -197,24 +133,15 @@
     ],
     "gardens": [
         {
-            "gasSensor": {
-                "sensorId": "001"
-            },
-            "humiditySensor": {
-                "sensorId": "001"
-            },
-            "lightSensor": {
-                "sensorId": "001"
-            },
-            "temperatureSensor": {
-                "sensorId": "001"
-            },
+            "gasSensor": {},
+            "humiditySensor": {},
+            "lightSensor": {},
+            "temperatureSensor": {},
             "doors": [
                 {
                     "material": "wood",
                     "doorSensor": {
-                        "isDoorOpen": false,
-                        "sensorId": "001"
+                        "isDoorOpen": false
                     }
                 }
             ]
@@ -224,16 +151,15 @@
         {
             "material": "wood",
             "doorSensor": {
-                "isDoorOpen": false,
-                "sensorId": "001"
+                "isDoorOpen": false
             }
         }
     ],
     "address": {
-        "streetNumber": 10,
+        "streetNumber": 29,
         "city": "Budapest",
         "country": "Hungary",
-        "postcode": 1134
+        "postcode": 1071
     }
 }
 ```
@@ -242,3 +168,54 @@
 * URL: <hostUrl>/fetch-sensors-data
 * Rest method: GET
 * Response body contains a list of house objects
+
+***
+***
+### Create a user
+* URL: <hostUrl>/users
+* Rest method: POST
+* Request body example:
+```
+{
+    "username":"John doe",
+    "email":"JohnDoe@gmail.com",
+    "passwordHash":"8273y423ihr8374w"
+}
+```
+* Response body contains a response message
+
+***
+### Remove a user
+* URL: <hostUrl>/users/{id}
+* Rest method: DELETE
+* Response body contains a response message
+
+### Authenticate a user
+* URL: <hostUrl>/users/login
+* Rest method: POST
+* Request body example:
+```
+{
+    "username": "John Doe",
+    "passwordHash": "some hash ksllsdkfdfklkdf"
+}
+```
+* Response body contains a response message
+
+***
+### Update user
+* URL: <hostUrl>/users/{id}
+* Rest method: PUT
+* Response body contains a response message
+
+***
+### Get user by id
+* URL: <hostUrl>/users/{id}
+* Rest method: GET
+* Response body contains user
+
+***
+### Get all users
+* URL: <hostUrl>/users
+* Rest method: GET
+* Response body contains a list of all users
