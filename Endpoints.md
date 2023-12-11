@@ -171,7 +171,7 @@
 * Response body contains a list of house objects
 
 ***
-### Fetching stored data from sensors from houses in the system -- not working
+### Fetching stored data from sensors from houses in the system
 * URL: <hostUrl>/fetch-all-sensors-data-no-generation
 * Rest method: GET
 * Response body contains a list of house objects
