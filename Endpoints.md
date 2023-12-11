@@ -1,9 +1,10 @@
-### Creating a house
+### Creating a house for a user
 * URL: <hostUrl>/create-house
 * Rest method: POST
 * Request body example:
 ```
 {
+    "userId": "{some user id}",
     "rooms": [
         {
             "gasSensor": {},
@@ -164,12 +165,17 @@
 }
 ```
 ***
-### Fetching data from sensors from houses in the system
-* URL: <hostUrl>/fetch-sensors-data
+### Fetching generated data from sensors from houses in the system
+* URL: <hostUrl>/fetch-all-sensors-data
 * Rest method: GET
 * Response body contains a list of house objects
 
 ***
+### Fetching stored data from sensors from houses in the system -- not working
+* URL: <hostUrl>/fetch-all-sensors-data-no-generation
+* Rest method: GET
+* Response body contains a list of house objects
+
 ***
 ### Create a user
 * URL: <hostUrl>/users
@@ -189,7 +195,7 @@
 * URL: <hostUrl>/users/{id}
 * Rest method: DELETE
 * Response body contains a response message
-
+***
 ### Authenticate a user
 * URL: <hostUrl>/users/login
 * Rest method: POST
